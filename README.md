@@ -25,7 +25,7 @@ The cleaned dataset (`retail_sales_clean.csv`) was queried to answer complex bus
 4. **Repeat Customer Identification:** Utilized `SELF-JOINS` to track customers purchasing the same subcategory across multiple distinct transactions.
 
 ## 3. Tableau Dashboard Architecture
-*(Link to Tableau Public Dashboard here)*
+*https://public.tableau.com/views/SalesAnalysis_17739379312840/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link*
 
 The interactive Tableau dashboard visualizes the clean dataset for stakeholders:
 - **KPI Scorecards:** Total Revenue, Total Orders, Average Order Value (AOV), and Total Customers.
